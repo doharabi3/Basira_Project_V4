@@ -1,0 +1,105 @@
+
+PROJECT TREE - Basira Project
+Generated: C:\Dan_WS\Basira_Project_V2.0
+======================================================================
+
+Basira_Project_V2.0/
+├── ai-service/
+│   ├── services/
+│   │   ├── __init__.py
+│   │   ├── comparator.py
+│   │   ├── quran_api.py
+│   │   └── speech_processor.py
+│   ├── templates/
+│   ├── utils/
+│   │   ├── __init__.py
+│   │   └── helpers.py
+│   ├── .env.template
+│   ├── Dockerfile
+│   ├── app.py
+│   ├── deploy.sh
+│   ├── dockerignore
+│   └── requirements.txt
+├── database/
+│   ├── rules/
+│   └── scripts/
+│       └── seed-lessons.js
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── ErrorBoundary.tsx
+│   │   │   ├── LoadingSpinner.tsx
+│   │   │   ├── ProtectedRoute.tsx
+│   │   │   └── Toaster.tsx
+│   │   ├── context/
+│   │   │   └── AuthContext.tsx
+│   │   ├── layouts/
+│   │   │   └── MainLayout.tsx
+│   │   ├── lib/
+│   │   │   └── firebase.ts
+│   │   ├── routes/
+│   │   │   ├── FeedbackPage.tsx
+│   │   │   ├── HomePage.tsx
+│   │   │   ├── LessonsPage.tsx
+│   │   │   ├── LiveSessionPage.tsx
+│   │   │   ├── LoginPage.tsx
+│   │   │   ├── PalestinePage.tsx
+│   │   │   ├── ProfilePage.tsx
+│   │   │   ├── ProgressPage.tsx
+│   │   │   ├── RecordingPage.tsx
+│   │   │   └── SettingsPage.tsx
+│   │   ├── types/
+│   │   │   └── index.ts
+│   │   ├── App.tsx
+│   │   ├── index.css
+│   │   └── main.tsx
+│   ├── .env.local
+│   ├── .env.template
+│   ├── index.html
+│   ├── package-lock.json
+│   ├── package.json
+│   ├── postcss.config.js
+│   ├── tailwind.config.js
+│   ├── tsconfig.json
+│   ├── tsconfig.node.json
+│   └── vite.config.ts
+├── functions/
+│   ├── src/
+│   │   ├── api/
+│   │   ├── triggers/
+│   │   ├── types/
+│   │   └── index.ts
+│   ├── eslintrc.js
+│   ├── package.json
+│   └── tsconfig.json
+├── steps/
+│   ├── DELIVERY_SUMMARY.md
+│   ├── DOCUMENTATION_INDEX.md
+│   ├── MASTER_PROMPT_GUIDE.md
+│   ├── PROJECT_CONTEXT.md
+│   ├── PROJECT_STRUCTURE.md
+│   ├── PROMPT_STAGE_1.md
+│   ├── PROMPT_STAGE_2.md
+│   ├── PROMPT_STAGE_3.md
+│   ├── README.md
+│   ├── STAGE_1_FRONTEND.md
+│   ├── STAGE_2_FIREBASE.md
+│   ├── STAGE_3_AI.md
+│   └── create_basira_folders.py
+├── .gitignore
+├── AI-SERVICE-README.md
+├── BASIRA-README.md
+├── INTEGRATION-GUIDE.md
+├── QUICK-REFERENCE.md
+├── README.md
+├── START-HERE.md
+├── run-ai-service.bat
+├── setup-ai-service.bat
+├── setup-ai-service.sh
+├── setup-basira.sh
+├── tsconfig.node.json
+└── verify_project_structure.py
+
+======================================================================
+Generated with verify_project_structure.py
